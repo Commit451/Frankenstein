@@ -2,7 +2,18 @@
 
 Relaunch your Android app when it crashes
 
-[![Build Status](https://travis-ci.org/Commit451/Frankenstein.svg?branch=master)](https://travis-ci.org/Commit451/Frankenstein) [![](https://jitpack.io/v/Commit451/Frankenstein.svg)](https://jitpack.io/#Commit451/Frankenstein)
+[![Build](https://github.com/Commit451/Frankenstein/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/Frankenstein/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/frankenstein.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/frankenstein)
+
+## Dependency
+
+Add `mavenCentral()` to your dependency repositories, then use the latest published version:
+
+```kotlin
+dependencies {
+    implementation("com.commit451:frankenstein:1.2.1")
+}
+```
 
 # Usage
 ```java
