@@ -1,5 +1,5 @@
 plugins {
-    id("com.android.application")
+    alias(libs.plugins.android.application)
 }
 
 android {
@@ -32,7 +32,7 @@ android {
 }
 
 dependencies {
-    implementation("androidx.appcompat:appcompat:1.8.0")
-    implementation("com.commit451:lifeline:2.0.3")
+    implementation(libs.appcompat)
+    implementation(libs.lifeline)
     implementation(project(":frankenstein"))
 }
