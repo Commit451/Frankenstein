@@ -8,6 +8,11 @@ junit = "4.13.2"
 annotation = "1.11.0"
 lifeline = "2.0.3"
 appcompat = "1.8.0"
+compileSdk = "37"
+compileSdkMinor = "2"
+targetSdk = "37"
+libraryMinSdk = "15"
+sampleMinSdk = "23"
 
 [libraries]
 lifeline = { module = "com.commit451:lifeline", version.ref = "lifeline" }
